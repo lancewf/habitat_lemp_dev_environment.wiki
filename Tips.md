@@ -4,6 +4,4 @@ In the deployed container:
 * $pkg_prefix is equal to {{pkg.prefix}} in templates files
 * {{pkgPathFor "core/nginx"}} is an example of how to get the path for a dependency's package folder. 
 * {{pkg.svc_config_path}} is the location where your custom files should run. 
-
-
- 
+* {{pkg.svc_data_path}} is not available until it is deployed.
