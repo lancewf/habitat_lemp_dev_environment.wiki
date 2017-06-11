@@ -1,9 +1,7 @@
 # Learning Habitat
-This project is a initial habitat package setup for a PHP server. This is a good second step in learning habitat. I would first take this [tutorial](https://www.habitat.sh/tutorials/getting-started/overview/). After that you can run this hello world and start breaking things apart. You should deploy this to a docker container and explore how everything is install in the container. 
+This project is a initial habitat package setup for a PHP server. This is a good second step in learning habitat. I would first take this [tutorial](https://www.habitat.sh/tutorials/getting-started/overview/). After that you can run this hello world and start breaking things apart. You should deploy this to a docker containers and explore how everything is install in the lancewf/lemp container. 
 
 The next steps:
-* Add mysql 
-* Create a database
 * Fill some sample data
 * Display data from the database in a PHP file.
 
